@@ -16,5 +16,7 @@ Tentatively, our site will be using the following plugins:
 
 ## How to Edit the Carousel
 1. Log in to Dashboard as an Administrator
-2. Select "Pages" and then a page with a carousel on it
-3. Find and edit the short code.
+2. Select "Pages" and then a page (such as "news") which has a carousel on it
+3. Find the location of the short code "[ultimatecarousels]" in the page text
+4. Find the "[carouselimages]" tag that you wish to edit, and change the link inside it to point to the image file you want.
+5. Click Publish
