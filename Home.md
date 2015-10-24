@@ -10,7 +10,11 @@ Tentatively, our site will be using the following plugins:
 1. Log in to Dashboard as an Administrator
 2. Select "Events" from the sidebar
 3. Select "Add New Event"
-4. Enter a Title and (optionally) body text
-5. Select Start and End Dates
+4. Enter a Title and (optionally) some descriptive text
+5. Under "Event Details" Select a Start Date and an End Date
 6. Click Publish
 
+## How to Edit the Carousel
+1. Log in to Dashboard as an Administrator
+2. Select "Pages" and then a page with a carousel on it
+3. Find and edit the short code.
